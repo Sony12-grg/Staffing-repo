@@ -1,0 +1,5 @@
+{
+  "name": "StaffSync Pro - Modern Staffing Sub-Application",
+  "description": "An industry-grade staffing workflow management system featuring Job Order creation, Candidate Assignment, and Timesheet Lifecycle Management. Designed with an enterprise-standard UI and a focus on SQL-driven business logic.",
+  "requestFramePermissions": []
+}
